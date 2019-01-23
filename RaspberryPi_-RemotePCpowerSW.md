@@ -30,3 +30,5 @@ https://www.amazon.co.jp/gp/product/B00L11KL10<BR>
 で、レシピです。<BR>
 簡単な概略図を<BR>
 ![](http://i.imgur.com/DN81X5H.jpg)
+スイッチのオンオフをソフトウェア上で試行しています。
+@PvtMotoさんのツイート: https://twitter.com/PvtMoto/status/1083028476880277504?s=09
