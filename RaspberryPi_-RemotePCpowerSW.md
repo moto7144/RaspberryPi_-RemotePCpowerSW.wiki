@@ -22,9 +22,11 @@ https://www.amazon.co.jp/gp/product/B00L11KL10<BR>
 ３；リレーモジュールAE-RELAY953B-5V<BR>
 　　http://akizukidenshi.com/catalog/g/gK-11245/<BR>
 　　５Vで十分ですというか１２Vはでかすぎます。SODIALとは配線が違いますがそのへんの合わせは後ほど<BR>
-４：あってもなくてもいいんですが、これを施すと本体のスイッチが使えません。<BR>
+４：あってもなくてもいいんですが、ラズパイスイッチを施すと本体のスイッチが使えません。<BR>
 　　世の中には色々あるもので本体電源を延長した上で本体の電源も有効にしてくれる分離基盤付き電源スイッチがあります。<BR>
 　　http://www.cv-s.co.jp/product/product_detal.php?jan_code=4560338902019&page=&category_code=0299<BR>
 　　でもこれ　売ってないんです。ほとんどディスコン・・何か電源ピンを分離するワイヤなりモジュールがあればいいのですが。　いずれ自作しましょう。
 
-で、レシピです。
+で、レシピです。<BR>
+簡単な概略図を<BR>
+![](http://i.imgur.com/DN81X5H.jpg)
