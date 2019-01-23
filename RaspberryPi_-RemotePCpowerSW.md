@@ -32,3 +32,9 @@ https://www.amazon.co.jp/gp/product/B00L11KL10<BR>
 ![](http://i.imgur.com/DN81X5H.jpg)
 スイッチのオンオフをソフトウェア上で試行しています。
 @PvtMotoさんのツイート: https://twitter.com/PvtMoto/status/1083028476880277504?s=09
+ある程度　目標のPCの起動状態を確認しながらのスイッチングを施したソースを荒削りですが展開しました。<BR>
+
+ただこのままではLANの中のみですから<BR>
+これからVPNの仕組みやダイナミックDNSなどの仕組みを組み込んだ<BR>
+つくりかたを書きたいと思います。<BR>
+それでは初投稿でした。<BR>
